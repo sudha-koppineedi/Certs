@@ -45,7 +45,7 @@ Because even chaos deserves organization.
 
 ## 👤 Warehouse Owner
 
-**Sudharani Koppineedi**
+**Sudha Rani Koppineedi**
 B.Tech, CSE | Aditya University
 Class of 2028
 
